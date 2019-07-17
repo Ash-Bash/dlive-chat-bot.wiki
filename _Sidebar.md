@@ -40,3 +40,5 @@
 * [TitleBar](https://github.com/Ash-Bash/dlive-chat-bot/wiki)
 ### `Toggle.tsx`
 * [Toggle](https://github.com/Ash-Bash/dlive-chat-bot/wiki)
+
+# Helpers
