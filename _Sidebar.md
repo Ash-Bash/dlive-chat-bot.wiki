@@ -1,3 +1,7 @@
+## Getting Started
+* [Custom Commands](https://github.com/CreativeBuilds/creative-bot/wiki/Custom-Commands)
+* [New Developer Setup](https://github.com/CreativeBuilds/creative-bot/wiki/New-Developer-Setup)
+
 ## CreativeUI
 * [CreativeUI Header](https://github.com/Ash-Bash/dlive-chat-bot/wiki)
 ### `AdvancedDiv.tsx`
