@@ -42,3 +42,4 @@
 * [Toggle](https://github.com/Ash-Bash/dlive-chat-bot/wiki)
 
 # Helpers
+* [Theme.tsx](https://github.com/Ash-Bash/dlive-chat-bot/wiki)
