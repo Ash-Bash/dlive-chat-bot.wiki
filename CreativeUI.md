@@ -1,5 +1,5 @@
 # CreativeUI Reference Guide
-CreativeUI is a Framework of Common & Generic Components that aims to make Development of the Bot as easy as possibly, and is also is there to help make the bot Theme-able by non-developers (aka Users) also as easy as possible. 
+CreativeUI is a Framework of Common & Generic Components that aims to make Development of the Bot as easy as possibly, and is also there to help make the bot Theme-able by non-developers (aka Users) also as easy as possible. 
 
 ## CreativeUI
 * [CreativeUI Header](https://github.com/Ash-Bash/dlive-chat-bot/wiki)
